@@ -30,8 +30,8 @@ lorec dataset ls multilang_100_percent
 
 ```shell
 -|------------  spl  numspl  scspl  nonewlinestabs  nocom  nostr  en_only  tokens      vocabsize
-1101000         1      1         0        1                 0        0        0          1851882609  762365
-1101001         1      1         0        1                 0        0        1          1851514913  605921
+1101000         1      1         0        1           0      0      0    1851882609     762365
+1101001         1      1         0        1           0      0      1    1851514913     605921
 ```
 
 ```shell

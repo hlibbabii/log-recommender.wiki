@@ -14,6 +14,10 @@ play|er|s
 ```
 play <sc_sep> er <sc_sep> s
 ```
+0.|3|4|5|e+|4
+```
+0. <sc_sep> 3 <sc_sep> 4 <sc_sep> 5 <sc_sep> e+ <sc_sep> 4
+```
 bestPlay|er|s
 ```
 best <cc_sep> play <sc_sep> er <sc_sep> s
@@ -41,6 +45,10 @@ While
 play|er|s
 ```
 <s> play er s </s>
+```
+0.|3|4|5|e+|4
+```
+<s> 0. 3 4 5 e+ 4 </s>
 ```
 bestPlay|er|s
 ```

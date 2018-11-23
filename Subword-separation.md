@@ -30,7 +30,10 @@ test_BestPlay|er|s_mod|if|ied
 ```
 test <us_sep> <cap> best <cc_sep> play <sc_sep> er <sc_sep> s <us_sep> mod <sc_sep> if <sc_sep> ied
 ```
-
+N_PLAY|ER|S_NUM
+```
+n <us_sep> play <sc_sep> er <sc_sep> s <us_sep> num 
+``
 
 ### boundaries
 
@@ -62,3 +65,7 @@ test_BestPlay|er|s_mod|if|ied
 ```
 <s> test <us_sep> <cap> best <cc_sep> play er s <us_sep> mod if ied </s>
 ```
+N_PLAY|ER|S_NUM
+```
+<s> n <us_sep> play er s <us_sep> num </s>
+``

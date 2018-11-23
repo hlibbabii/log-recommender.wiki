@@ -33,7 +33,7 @@ test <us_sep> <cap> best <cc_sep> play <sc_sep> er <sc_sep> s <us_sep> mod <sc_s
 N_PLAY|ER|S_NUM
 ```
 n <us_sep> play <sc_sep> er <sc_sep> s <us_sep> num 
-``
+```
 
 ### boundaries
 

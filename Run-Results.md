@@ -1,4 +1,4 @@
-### 26.10.19
+### 26.10.18
 
 ```shell
 lorec dataset ls -l en_100_percent
@@ -64,4 +64,21 @@ lorec vocab oov multilang_100_percent
 -|------------  vocabsize  n_tokens    >=2     >=2             >=3     >=3             >=4     >=4             >=5     >=5
 1101000         762365     1851882609  507141  255224(0.014%)  375584  518338(0.028%)  322427  677809(0.037%)  274316  870253(0.047%)
 1101001         605921     1851514913  435306  170615(0.009%)  336964  367299(0.020%)  291378  504057(0.027%)  250615  667109(0.036%)
+```
+
+### 27.11.18
+
+Preparation
+```shell
+cd ~/log-recommender
+cp /home/lv71161/hlibbabii/log-recommender/nn-data/new_framework/en_100_percent/metadata/101010/vocab vocab
+python logrec/dataprep/split/bpe.py --reset --n-merges 1000 --base-dir ~/log-recommender/
+```
+
+
+```shell
+lorec dataset ls -l en_100_percent
+```
+
+```shell
 ```

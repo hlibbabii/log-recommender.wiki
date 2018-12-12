@@ -47,25 +47,25 @@ While
 ```
 play|er|s
 ```
-<s> play er s </s>
+<cc> play er s </cc>
 ```
 0.|3|4|5|e+|4
 ```
-<s> 0. 3 4 5 e+ 4 </s>
+<cc> 0. 3 4 5 e+ 4 </cc>
 ```
 bestPlay|er|s
 ```
-<s> best <cc_sep> play er s </s>
+<cc> best <cc> play er s </cc>
 ```
 test_BestPlay|er|s
 ```
-<s> test <us_sep> <cap> best <cc_sep> play er s </s>
+<cc> test <us> <cap> best <cc> play er s </cc>
 ```
 test_BestPlay|er|s_mod|if|ied
 ```
-<s> test <us_sep> <cap> best <cc_sep> play er s <us_sep> mod if ied </s>
+<cc> test <us> <cap> best <cc> play er s <us> mod if ied </cc>
 ```
 N_PLAY|ER|S_NUM
 ```
-<s> n <us_sep> play er s <us_sep> num </s>
+<cc> n <us> play er s <us> num </cc>
 ``

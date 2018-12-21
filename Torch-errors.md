@@ -52,3 +52,6 @@ AttributeError: module 'torch' has no attribute 'float32'
 ```
 
 #### Solution 
+
+in fastai/environment.yml:
+  - torchtext==*0.2.3*

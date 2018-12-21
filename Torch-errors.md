@@ -24,4 +24,28 @@ ImportError: dlopen: cannot load any more object with static TLS
 #### Solution (no sure)
 move `import torch` up or down  
 
+### ERROR: classifier.dataset_generator (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: classifier.dataset_generator
+Traceback (most recent call last):
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/unittest/loader.py", line 428, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/unittest/loader.py", line 369, in _get_module_from_name
+    __import__(name)
+  File "/home/travis/build/hlibbabii/log-recommender/tests/classifier/dataset_generator.py", line 3, in <module>
+    from logrec.classifier.dataset_generator import create_case
+  File "/home/travis/build/hlibbabii/log-recommender/tests/../logrec/classifier/dataset_generator.py", line 7, in <module>
+    from logrec.classifier.context_datasets import ContextsDataset, get_dir_and_file, WORDS_IN_CONTEXT_LIMIT
+  File "/home/travis/build/hlibbabii/log-recommender/tests/../logrec/classifier/context_datasets.py", line 5, in <module>
+    from torchtext import data
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/site-packages/torchtext/__init__.py", line 1, in <module>
+    from . import data
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/site-packages/torchtext/data/__init__.py", line 4, in <module>
+    from .field import RawField, Field, ReversibleField, SubwordField, NestedField, LabelField
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/site-packages/torchtext/data/field.py", line 61, in <module>
+    class Field(RawField):
+  File "/home/travis/miniconda/envs/fastai/lib/python3.6/site-packages/torchtext/data/field.py", line 118, in Field
+    torch.float32: float,
+AttributeError: module 'torch' has no attribute 'float32'
 
+#### Solution 

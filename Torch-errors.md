@@ -24,7 +24,9 @@ ImportError: dlopen: cannot load any more object with static TLS
 #### Solution (no sure)
 move `import torch` up or down  
 
-### ERROR: classifier.dataset_generator (unittest.loader._FailedTest)
+### AttributeError: module 'torch' has no attribute 'float32'
+```
+ERROR: classifier.dataset_generator (unittest.loader._FailedTest)
 ----------------------------------------------------------------------
 ImportError: Failed to import test module: classifier.dataset_generator
 Traceback (most recent call last):
@@ -47,5 +49,6 @@ Traceback (most recent call last):
   File "/home/travis/miniconda/envs/fastai/lib/python3.6/site-packages/torchtext/data/field.py", line 118, in Field
     torch.float32: float,
 AttributeError: module 'torch' has no attribute 'float32'
+```
 
 #### Solution 

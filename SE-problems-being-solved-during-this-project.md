@@ -9,6 +9,7 @@ Tools:
 
 Params:
 1. preprocess params
+1. nn-params
 
 Command line tool to have a simple functionality access point (facade)
 

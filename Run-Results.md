@@ -111,3 +111,49 @@ lorec dataset ls -l en_100_percent
 114010          1       1         4    0      1               0       2521543652  1118
 114110          1       1         4    1      1               0       2633991733  1118
 ```
+
+### 01.01.19
+
+Training classifier from scratch. threshold - 25 %. 
+
+negative test-cases from files without logging. fake logs are inserted in loggable blocks after { } or ;
+
+positive test cases - one of the log-statements in a file is replaced  
+```
+data = Data(
+    dataset=DEFAULT_DATASET,
+    repr='104110',
+    percent=5,
+    start_from=0,
+)
+
+arch = Arch(
+    bidir=False,
+    bs=32,
+    bptt=200,
+    em_sz=150,  # size of each embedding vector
+    nh=300,  # number of hidden activations per layer
+    nl=3,  # number of layers
+    min_freq=0,
+    betas=[0.7, 0.99],
+    clip=0.3,
+    reg_fn=RegFn(alpha=2, beta=1),
+    drop=Droupouts(outi=0.05, out=0.05, w=0.1, oute=0.02, outh=0.05),
+)
+lr= 1e-3
+Stage(0, Cycle(len=5, n=1, mult=2))
+
+```
+
+```
+INFO:fastai.model:epoch      trn_loss   val_loss   accuracy   mrr        
+INFO:fastai.model:    0      0.204973   0.217988   0.91371    0.956855  
+INFO:root:Starting validation
+INFO:fastai.model:    1      0.156579   0.181444   0.925517   0.962759  
+INFO:root:Starting validation
+INFO:fastai.model:    2      0.161824   0.170267   0.928578   0.964289  
+INFO:root:Starting validation
+INFO:fastai.model:    3      0.12457    0.150822   0.937987   0.968993  
+INFO:root:Starting validation
+INFO:fastai.model:    4      0.109997   0.154174   0.937367   0.968683
+```

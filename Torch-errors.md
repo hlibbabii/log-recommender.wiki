@@ -55,3 +55,23 @@ AttributeError: module 'torch' has no attribute 'float32'
 
 in fastai/environment.yml:
   - torchtext==**0.2.3**
+
+### RuntimeError: given sequence has an invalid size of dimension 2: 0
+
+```
+File "logrec/classifier/log_position_classifier.py", line 171, in <module>
+    run(args.force_rerun)
+  File "logrec/classifier/log_position_classifier.py", line 157, in run
+    show_tests(fs.classification_test_path, model, text_field)
+  File "logrec/classifier/log_position_classifier.py", line 113, in show_tests
+    output_predictions(model, text_field, LEVEL_LABEL, context.rstrip("\n"), 2, label.rstrip("\n"))
+  File "/home/lv71161/hlibbabii/log-recommender/logrec/langmodel/utils.py", line 21, in output_predictions
+    t=to_gpu(input_field.numericalize(words, -1))
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torchtext/data/field.py", line 310, in numericalize
+    arr = self.tensor_type(arr)
+RuntimeError: given sequence has an invalid size of dimension 2: 0
+```
+
+#### Solution
+
+Text field in the example is an empty list

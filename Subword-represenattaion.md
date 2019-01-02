@@ -1,4 +1,4 @@
-## Subword separation approaches
+## Subword representation approaches
 
 ### Separators 
 

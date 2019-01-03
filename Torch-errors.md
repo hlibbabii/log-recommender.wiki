@@ -72,6 +72,17 @@ File "logrec/classifier/log_position_classifier.py", line 171, in <module>
 RuntimeError: given sequence has an invalid size of dimension 2: 0
 ```
 
-#### Solution
+### Solution
 
 Text field in the example is an empty list
+
+### ZeroDivisionError: Weights sum to zero, can't be normalized
+#### Solution
+increase data/decrease bptt
+
+### RuntimeError: matrix and vector expected, got 3D, 2D
+logits = torch.mv(valid_pointer_history, rnn_out[idx])
+RuntimeError: matrix and vector expected, got 3D, 2D at /opt/conda/conda-bld/pytorch_1518244421288/work/torch/lib/TH/generic/THTensorMath.c:1324:
+
+#### Solution
+batch size should be 1

@@ -422,3 +422,158 @@ INFO - 2019-01-06 01:27:38,453 :    1      0.5279     0.504561   0.751302   0.87
 INFO - 2019-01-06 01:56:05,482 :Starting validation
 INFO - 2019-01-06 02:01:41,153 :    2      0.499083   0.495726   0.75408    0.87704
 ```
+
+
+#### Examples
+```java
+617x<pad> package jrds.standalone;
+import java.io.File;
+import java.util.Properties;
+import jrds.HostsList;
+import jrds.PropertiesManager;
+import jrds.StoreOpener;
+import jrds.starter.Timer;
+import org.apache.log4J.Logger;
+
+/* * * @ author `e Bacchella **/
+public class Collector extends CommandStarterImpl{
+    static final private Logger logger = Logger.getLogger ( Collector.class );
+    String propFile = " jrds.properties ";
+
+    public void configure ( Properties configuration ){
+        <log_statement> 
+        propFile = configuration.getProperty ( " propertiesFile " , propFile );
+    }
+
+    public void start ( String [ ] args ) throws Exception{
+        PropertiesManager pm = new PropertiesManager ( new File ( propFile ) );
+        jrds.JrdsLoggerConfiguration.configure ( pm );
+        System.getProperties ( ).setProperty ( " java.awt.headless " , " true " );
+        System.getProperties ( ).putAll ( pm );
+        StoreOpener.prepare ( pm.rrdbackend , pm.dbPoolSize );
+        HostsList hl = new HostsList ( pm );
+
+        ?????????????????????
+
+        for ( Timer t : hl.getTimers ( ) ){
+            t.collectAll ( );
+        }
+        StoreOpener.stop ( );
+    }
+}
+953x<pad>
+```
+0: [0.82391]
+1: [0.17609]
+Actual label: 1
+
+```java
+784x<pad> package org.hyperion;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+import org.hyperion.<non_eng>.FileServer;
+import org.hyperion.rs2.RS2Server;
+import org.hyperion.rs2.model.World;
+/* * * A class to start both the file and game servers.* @ author Graham Edgecombe **/
+public class Server{
+    /* * * The protocol version.*/
+    public static final int VERSION = 317;
+    /* * * Logger instance.*/
+    private static final Logger logger = Logger.getLogger ( Server.class.getName ( ) );
+    /* * * The entry point of the application.* @ param args The command line arguments.*/
+    public static void main ( String [ ] args ){
+
+
+        <log_statement> 
+        World.getWorld ( );
+        // this starts off background loading 
+        try{
+            new FileServer ( ).bind ( ).start ( );
+            new RS2Server ( ).bind ( RS2Server.PORT ).start ( );
+        } catch ( Exception ex ){
+            logger.log ( Level.SEVERE , " Error starting Hyperion." , ex );
+            System.exit ( 1 );
+        }
+    }
+}
+ 886x<pad>
+```
+
+0: [0.94024]
+1: [0.05976]
+Actual label: 0
+
+```java
+621x<pad> /* * Copyright 2010 Hjortur Stefan Olafsson * * Licensed under the Apache License , Version 2.0 ( the " License " );
+* you may not use this file except in compliance with the License.* You may obtain a copy of the License at * * http : // www.apache.org / licenses / 
+LICENSE - 2.0 * * Unless required by applicable law or agreed to in writing , software * distributed under the License is distributed on an " AS IS " 
+BASIS , * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND , either express or implied.* See the License for the specific language governing permissions a
+nd * limitations under the License.**/
+package twigkit.klustr.strategy;
+import org.slf4J.Logger;
+import org.slf4J.LoggerFactory;
+import twigkit.klustr.ResourcesModificationException;
+/* * * Select resource from cluster by round - robin.**/
+public class RoundRobin < T > implements Strategy < T >{
+    private static final Logger logger = LoggerFactory.getLogger ( RoundRobin.class );
+    private T [ ] resources;
+    private int resourceToUse;
+    public void setResources ( T...resources ) throws ResourcesModificationException{
+        this.resources = resources;
+    }
+    public T next ( ){
+        if ( resourceToUse >= resources.length ){
+
+            ????????????????????????????
+
+            resourceToUse = 0;
+        }
+        T resource = resources [ resourceToUse ++ ];
+        if ( logger.isDebugEnabled ( ) ){
+        }
+        return resource;
+    }
+
+    public void reset ( ){
+        resourceToUse = 0;
+    }
+}
+ 934x<pad>
+```
+
+0: [0.96562]
+1: [0.03438]
+Actual label: 0
+
+```java
+840x<pad> package com.util.tools;
+import org.apache.log4J.Logger;
+import org.apache.log4J.PropertyConfigurator;
+
+public class Log{
+    private static Logger logger = Logger.getLogger ( Log.class );
+    static{
+        PropertyConfigurator.configure ( "./ config / log4J.properties " );
+    }
+    public static void debug ( String debugInfo ){
+        <log_statement>
+    }
+    public static void info ( String Info ){
+        <log_statement>
+    }
+    public static void error ( String errInfo ){
+        <log_statement>
+    }
+    public static void main ( String argsp [ ] ){
+
+        ???????????????????????
+
+        <log_statement>}
+    }
+ 996x<pad>
+```
+
+0: [0.9358]
+1: [0.0642]
+Actual label: 1
+

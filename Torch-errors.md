@@ -88,3 +88,44 @@ RuntimeError: matrix and vector expected, got 3D, 2D at /opt/conda/conda-bld/pyt
 
 #### Solution
 batch size should be 1
+
+### ValueError: Expected more than 1 value per channel when training, got input size [1, 900]
+
+```
+File "logrec/classifier/log_position_classifier.py", line 215, in <module>
+    run(args.force_rerun)
+  File "logrec/classifier/log_position_classifier.py", line 194, in run
+    train(fs, learner, classifier_training_param.classifier_training)
+  File "logrec/classifier/log_position_classifier.py", line 99, in train
+    file=open(training_log_file, 'w+')
+  File "/home/lv71161/hlibbabii/fastai/fastai/learner.py", line 293, in fit
+    return self.fit_gen(self.model, self.data, layer_opt, n_cycle, **kwargs)
+  File "/home/lv71161/hlibbabii/fastai/fastai/learner.py", line 240, in fit_gen
+    swa_eval_freq=swa_eval_freq, text_field=self.text_field, **kwargs)
+  File "/home/lv71161/hlibbabii/fastai/fastai/model.py", line 153, in fit
+    loss = model_stepper.step(V(x),V(y), epoch)
+  File "/home/lv71161/hlibbabii/fastai/fastai/model.py", line 50, in step
+    output = self.m(*xs)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/module.py", line 357, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/container.py", line 67, in forward
+    input = module(input)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/module.py", line 357, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/home/lv71161/hlibbabii/fastai/fastai/lm_rnn.py", line 218, in forward
+    l_x = l(x)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/module.py", line 357, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/home/lv71161/hlibbabii/fastai/fastai/lm_rnn.py", line 197, in forward
+    def forward(self, x): return self.lin(self.drop(self.bn(x)))
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/module.py", line 357, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/modules/batchnorm.py", line 37, in forward
+    self.training, self.momentum, self.eps)
+  File "/home/lv71161/hlibbabii/anaconda3/envs/fastai/lib/python3.6/site-packages/torch/nn/functional.py", line 1011, in batch_norm
+    raise ValueError('Expected more than 1 value per channel when training, got input size {}'.format(size))
+ValueError: Expected more than 1 value per channel when training, got input size [1, 900]
+```
+
+#### Solution
+

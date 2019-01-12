@@ -16,3 +16,18 @@ nn-data/new_framework/en_100_percent/classification/location/10411/train/735_had
 nn-data/new_framework/en_100_percent/classification/location/10411/train/636_camel.label 1013
 nn-data/new_framework/en_100_percent/classification/location/10411/train/640_openflexo.label 1310
 ```
+
+#### Split one project to train/test/valid set
+
+Create fodlers
+```shell
+mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/train
+mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/test
+mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/valid
+cd /home/lv71161/hlibbabii/raw_datasets/devanbu/data/en_100_percent/train/640_openflexo
+find . -type d | xargs -I{} mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/train/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/test/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/valid/{}
+```
+
+```shell
+find . -type f | sort -R | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/{}
+```

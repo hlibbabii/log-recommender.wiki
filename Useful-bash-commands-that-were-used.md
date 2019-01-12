@@ -28,11 +28,12 @@ cd /home/lv71161/hlibbabii/raw_datasets/devanbu/data/en_100_percent/train/640_op
 find . -type d | xargs -I{} mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/train/640_openflexo/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/test/640_openflexo/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/valid/640_openflexo/{}
 ```
 
-check the total number of files in the project
+Check the total number of files in the project
 ```shell
 find . -type f | wc -l
 ```
 
+Copy files
 ```shell
 find . -type f | sort -R > ~/openflexo.files
 cat ~/openflexo.files | head -800 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/test/640_openflexo/{}

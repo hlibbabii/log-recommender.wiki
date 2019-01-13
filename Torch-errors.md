@@ -89,6 +89,19 @@ RuntimeError: matrix and vector expected, got 3D, 2D at /opt/conda/conda-bld/pyt
 #### Solution
 batch size should be 1
 
+### ValueError: __len__() should return >= 0
+
+  File "/home/hlib/thesis/fastai-fork/fastai/model.py", line 180, in fit
+    validate_skip=validate_skip, text_field=text_field)
+  File "/home/hlib/thesis/fastai-fork/fastai/model.py", line 257, in validate
+    for (*x, y) in iter(dl):
+  File "/home/hlib/thesis/fastai-fork/fastai/nlp.py", line 133, in __next__
+    if self.i >= self.n-1 or self.iter>=len(self): raise StopIteration
+ValueError: __len__() should return >= 0
+
+#### Solution
+Try setting smaller bptt?
+
 ### ValueError: Expected more than 1 value per channel when training, got input size [1, 900]
 
 ```

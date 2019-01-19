@@ -31,21 +31,21 @@
 ### Classification
 
 #### Location
-- [ ] without pretraining bptt=990, nh=300, em=150, FW
+- [x] without pretraining bptt=990, nh=300, em=150, FW
 - [ ] without pretraining bptt=990, nh=600, em=300, FW
-- [ ] without pretraining bptt=990, nh=300, em=150, BW
+- [x] without pretraining bptt=990, nh=300, em=150, BW
 - [ ] without pretraining bptt=990, nh=600, em=300, BW
 
 #### Level (categorical)
 
-- [ ] without pretraining bptt=990, nh=300, em=150, FW
+- [x] without pretraining bptt=990, nh=300, em=150, FW
 - [ ] without pretraining bptt=990, nh=600, em=300, FW
-- [ ] without pretraining bptt=990, nh=300, em=150, BW
+- [x] without pretraining bptt=990, nh=300, em=150, BW
 - [ ] without pretraining bptt=990, nh=600, em=300, BW
 
 #### Level (binary: trace/debug/info vs warn/error/fatal)
 
-- [ ] without pretraining bptt=990, nh=300, em=150, FW
+- [x] without pretraining bptt=990, nh=300, em=150, FW
 - [ ] without pretraining bptt=990, nh=600, em=300, FW
-- [ ] without pretraining bptt=990, nh=300, em=150, BW
+- [x] without pretraining bptt=990, nh=300, em=150, BW
 - [ ] without pretraining bptt=990, nh=600, em=300, BW

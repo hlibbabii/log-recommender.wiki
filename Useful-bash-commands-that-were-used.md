@@ -4,7 +4,7 @@
 ls nn-data/new_framework/en_100_percent/classification/location/10411/train/*.label | xargs -I{}  bash -c "printf \"{} \"; grep "^[01]$" {} | wc -l " | sort -n -k 2
 ```
 
-##### Sample output
+ Sample output
 ```shell
 ...
 nn-data/new_framework/en_100_percent/classification/location/10411/train/802_geotools.label 540
@@ -21,11 +21,13 @@ nn-data/new_framework/en_100_percent/classification/location/10411/train/640_ope
 
 Create fodlers
 ```shell
-mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/train
-mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/test
-mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/640_openflexo/valid
-cd /home/lv71161/hlibbabii/raw_datasets/devanbu/data/en_100_percent/train/640_openflexo
-find . -type d | xargs -I{} mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/train/640_openflexo/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/test/640_openflexo/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/valid/640_openflexo/{}
+DATASET="camel"
+PROJ="636_camel"
+mkdir -p "/home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/$PROJ/train"
+mkdir -p "/home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/$PROJ/test"
+mkdir -p "/home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/$PROJ/valid"
+cd "/home/lv71161/hlibbabii/raw_datasets/devanbu/data/en_100_percent/train/$PROJ"
+find . -type d | xargs -I{} mkdir -p /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/train/$PROJ/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/test/$PROJ/{} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/valid/$PROJ/{}
 ```
 
 Check the total number of files in the project
@@ -35,10 +37,10 @@ find . -type f | wc -l
 
 Copy files
 ```shell
-find . -type f | sort -R > ~/openflexo.files
-cat ~/openflexo.files | head -800 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/test/640_openflexo/{}
-cat ~/openflexo.files | head -1600 | tail -800 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/valid/640_openflexo/{}
-cat ~/openflexo.files | tail -4267 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/1proj/train/640_openflexo/{}
-rm ~/openflexo.files
+find . -type f | sort -R > ~/files.tmp
+cat ~/files.tmp | head -1300 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/test/$PROJ/{}
+cat ~/files.tmp | head -2600 | tail -1300 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/valid/$PROJ/{}
+cat ~/files.tmp | tail -5685 | xargs -I{} cp {} /home/lv71161/hlibbabii/raw_datasets/devanbu/data/$DATASET/train/$PROJ/{}
+rm ~/files.tmp
 echo "Done"
 ```

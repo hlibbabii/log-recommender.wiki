@@ -56,3 +56,18 @@ for BASE_LR in "${BASE_LRS[@]}"; do
 	done;
 done;
 ```
+
+#### Collect hyperparam search results
+```shell
+PATTERN="^100"
+for f in $(ls | grep "$PATTERN"); do 
+	drop=$(tr "," "\n" < $f/params.json | grep "drop" | grep "multiplier") 
+	lr=$(tr "," "\n" < $f/params.json | grep "base_lr")
+	epoch=$(cat $f/models/epoch.best)
+	loss=$(cat $f/models/loss.best)
+	acc=$(cat $f/models/acc.best)
+
+	out="$out\n$drop\t$lr\t$epoch\t$loss\t$acc"
+done
+echo -e "$out"
+```

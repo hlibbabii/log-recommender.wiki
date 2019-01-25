@@ -52,7 +52,7 @@ BASE_LRS=( "7e-2" "3e-2" "1e-2" "7e-3" "3e-3" "1e-3" "7e-4" "3e-4" "1e-4" "7e-5"
 DROPOUTS_MULTIPLIERS=( 0.5 1 2 3 5 7 9 11 14 17 )
 for BASE_LR in "${BASE_LRS[@]}"; do
 	for DROPOUTS_MULTIPLIER in "${DROPOUTS_MULTIPLIERS[@]}"; do
-		echo "{'training.lrs.base_lr': $BASE_LR, 'arch.drop.multiplier': $DROPOUTS_MULTIPLIER}" > 1.clp.${BASE_LR}_${DROPOUTS_MULTIPLIER}.py;
+		echo "{\"training.lrs.base_lr\": $BASE_LR, \"arch.drop.multiplier\": $DROPOUTS_MULTIPLIER}" > 1.clp.${BASE_LR}_${DROPOUTS_MULTIPLIER}.py;
 	done;
 done;
 ```

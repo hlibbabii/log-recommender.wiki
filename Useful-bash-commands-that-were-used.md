@@ -48,8 +48,8 @@ echo "Done"
 #### Gen param space
 
 ```shell
-BASE_LRS=( "1e-2" "7.5e-3" "5e-3" "2.5e-3" "1e-3" "7.5e-4" "5e-4" "2.5e-4" "1e-4" )
-DROPOUTS_MULTIPLIERS=( 0.2 0.6 1 1.4 1.8 2.2 2.6 3 3.5 4 5 6 7 )
+BASE_LRS=( "1e-2" "8e-3" "6e-3" "4e-3" "2e-3" "1e-3" "7.5e-4" "5e-4" "2.5e-4" )
+DROPOUTS_MULTIPLIERS=( 0.2 0.6 1 1.4 1.8 2.2 2.6 3 3.5 4 4.5 5 6 7 )
 for BASE_LR in "${BASE_LRS[@]}"; do
 	for DROPOUTS_MULTIPLIER in "${DROPOUTS_MULTIPLIERS[@]}"; do
 		echo "{\"training.lrs.base_lr\": $BASE_LR, \"arch.drop.multiplier\": $DROPOUTS_MULTIPLIER}" > 1.clp.${BASE_LR}_${DROPOUTS_MULTIPLIER}.py;

@@ -1,0 +1,26 @@
+== Transfer learning
+
+Transfer learning techniques appeared to be effective in Computer Vision [...], whereas applying these techniques to NLP tasks until recent time did not seem to show great results [...].
+
+[Ulmfit] proposes a Universal Language Model Fine-tuning for Text Classification [Ulmfit] which can be used to solve any NLP classification task having a limited amount of labeled data. 
+.This method consists of 3 stages:
+. General-Domain LM pretraining;
+. Target task LM fine-tuning;
+. Target task classifier fine-tuning.
+
+
+
+When training a classifier using pretrained LM, we use techniques proposed by [Ulmfit].
+
+==== Discriminative fine-tuning
+
+
+
+==== Gradual unfreezing
+
+
+=== References
+
+Ulmfit
+
+How transferible are features in nn

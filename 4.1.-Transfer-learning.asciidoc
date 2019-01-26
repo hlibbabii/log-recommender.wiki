@@ -14,7 +14,9 @@ When training a classifier using pretrained LM, we use techniques proposed by [U
 
 Different layers of the deep neural network capture different information. Moreover, the earlier layers contain more general knowledge [How transferable are features]. To solve the target task, some layers of the pretrained network need to be adjusted more than others. For that discriminative learning rates are used.
 
-[[Formulas go here]]
+\[
+\theta_t^l=\theta_{t-1}^l-\eta^l*\delta_{\theta^l}*J(\theta)
+\]
 
 In this way, the first layers are trained slowly, which prevents the model from forgetting that general information which it learned during pretraining. The last layers, which contain more task-specific weight have to be trained to a bigger extent and therefore are trained more aggressively to converge faster.
 

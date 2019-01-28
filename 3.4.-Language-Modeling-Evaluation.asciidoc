@@ -32,33 +32,39 @@ lm_training = LMTraining(
 
 == Performance depending on vocab size and amount of data used
 
-=== 50%, 1 epoch
+=== 50%, 1+1 epoch
 
 .vocab - 1000
 [source, shell]
 1.363392 1.341136 0.69306 0.772244 (585 min)
+1.291695 1.272443 0.705841 0.783122 (575 min)
 
 .vocab - 5000
 [source, shell]
 1.697093 1.629089 0.675139 0.748936 (502 min)
+1.598158 1.538505 0.689103 0.761471 (513 min)
 
 .vocab - 10000
 [source, shell]
 1.782589 1.710251 0.679535 0.749608 (860 min)
+...in progress ...
 
-=== 5%, 10 epoch
+=== 5%, 10 + 10 epochs
 
 .vocab - 1000
 [source, shell]
 1.182491 1.544307 0.661536 0.744862  (561 min)
+1.100755 1.502595 0.669636 0.752061 (543 min)
 
 .vocab - 5000
 [source, shell]
 1.334392 1.840213 0.644918 0.722591 (492 min)
+1.239305 1.789461 0.652876 0.73004 (472 min)
 
 .vocab - 10000
 [source, shell]
 1.38626 1.902354 0.652485 0.726482
+...in progress ...
 
 == Performance depending on bptt
 

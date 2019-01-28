@@ -1,0 +1,93 @@
+.Basic config used:
+[source,python]
+----
+data = Data(
+    dataset=DEFAULT_DATASET,
+    repr='10411',
+    percent=5,
+    start_from=0,
+    backwards=False
+)
+arch = Arch(
+    bidir=False,
+    qrnn=False,
+    bs=32,
+    validation_bs=16,
+    bptt=990,
+    em_sz=300,  # size of each embedding vector
+    nh=650,  # number of hidden activations per layer
+    nl=3,  # number of layers
+    adam_betas=[0.7, 0.99],
+    clip=0.3,
+    reg_fn=RegFn(alpha=2, beta=1),
+    drop=Droupouts(outi=0.05, out=0.05, w=0.1, oute=0.02, outh=0.05, multiplier=1.0),
+)
+lm_training = LMTraining(
+    lr=1e-3,
+    wds=1e-6,
+    cycle=Cycle(n=1, len=10, mult=2),
+    early_stop=True
+)
+----
+
+== Performance depending on vocab size and amount of data used
+
+=== 50%, 1 epoch
+
+.vocab - 1000
+[source, shell]
+1.363392 1.341136 0.69306 0.772244 (585 min)
+
+.vocab - 5000
+[source, shell]
+1.697093 1.629089 0.675139 0.748936 (502 min)
+
+.vocab - 10000
+[source, shell]
+1.782589 1.710251 0.679535 0.749608 (860 min)
+
+=== 5%, 10 epoch
+
+.vocab - 1000
+[source, shell]
+1.182491 1.544307 0.661536 0.744862  (561 min)
+
+.vocab - 5000
+[source, shell]
+1.334392 1.840213 0.644918 0.722591 (492 min)
+
+.vocab - 10000
+[source, shell]
+1.38626 1.902354 0.652485 0.726482
+
+== Performance depending on bptt
+
+=== 5%, 10 epoch, vocab - 1000
+
+.bptt = 990
+[source, shell]
+1.182491 1.544307 0.661536 0.744862  (561 min)
+
+.bptt = 490
+[source, shell]
+1.15113 1.50791 0.667299 0.750566 (588 min)
+
+=== 5%, 10 epoch, vocab - 5000
+
+.bptt = 990
+[source, shell]
+1.334392 1.840213 0.644918 0.722591 (492 min)
+
+.bptt = 490
+[source, shell]
+1.290701 1.817617 0.651939 0.728441 (580 min)
+
+=== 5%, 10 epoch, vocab - 10000
+
+.bptt = 990
+[source, shell]
+1.38626 1.902354 0.652485 0.726482
+
+.bptt = 490
+[source, shell]
+1.41428 1.889693 0.656356 0.730259

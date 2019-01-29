@@ -97,3 +97,25 @@ lm_training = LMTraining(
 .bptt = 490
 [source, shell]
 1.41428 1.889693 0.656356 0.730259
+
+=== 50%, 1 epoch, vocab - 1000
+
+.bptt = 90 (bs = 128/64)
+[source, shell]
+1.245649 1.293648 0.702022 0.779866 (360 min)
+
+=== 50%, 1 epoch, vocab - 10000
+
+.bptt = 20 (bs = 128/64)
+[source, shell]
+1.609603 1.782578 0.668518 0.741076 (498 min)
+
+=== 50%, 1 epoch, vocab - 5000
+
+.bptt = 10 (bs = )
+[source, shell]
+1.739542 1.844419 0.649112 0.725699 (682 min)
+
+.bptt = 20 (bs =)
+[source, shell]
+1.609014 1.714307 0.664629 0.74019 (451)

@@ -4,8 +4,10 @@ This parameter defines whether non-English words/non-English parts of the file s
 
 ==== Possible values:
 
-* `0` - non-English words/parts of the file are kept as they are
-* `1` - non English words/part of the file are replaced with placeholders
+* `0` - non-English words/parts of the file are kept as they are;
+* `1` - non-English words/part of the file are replaced with placeholders.
+
+=== Connection with Lower/Upper-case
 
 === COM_STR
 
@@ -53,6 +55,9 @@ This parameter defines whether tabs and newlines should be kept.
 * `1` - newlines and tabs are removed
 
 
+== Not supported Combinations:
+
+`NO_SPL=0` and `EN_ONLY=1`
 
 
 For simplicity the PrepConfig can be encoded into a string of digits where every digit corresponds to the value of a preprocess parameter.
@@ -67,20 +72,30 @@ TABS_NEWLINES = 1
 
 .Example:
 [source, java]
-if () { // FIXME
-    _print("Überraschung");
+void test_WordUeberraschungPrinter() {
+    if (eps >= 0.345e+4) { // FIXME
+        _print("     ...     Überraschung");
+    }
 }
 
 00000
+[source, python]
+['void', 'test_WordUeberraschungPrinter', '(', ')', '{', '\n', '\t', 'if', '(', 'eps', '>=', '0.345e+4', ')', '`l', '{', '//', '`Cs', 'fixme', '\n', '\t', '\t', '`u', 'print', '(', '"', '.', '.', '.', '`C', 'überraschung', '"', ')', ';', '\n', '\t', '}', 'l`', '\n', '}']
 
 11101
+[source, python]
+['void', 'test', '`u', '`C', 'word', '`c', 'ueberraschung', '`c', 'printer', '(', ')', '{', '\n', 'if', '(', 'eps', '>=', '0.345e+4', ')', '`l', '{', '//', '`Cs', 'fixme', '\n', '`u', 'print', '(', '"', '.', '.', '.', '`C', '`E', '"', ')', ';', '\n', '}', 'l`', '\n', '}']
 
 02201
+[source, python]
+['void', 'test', '`u', '`C', 'word', '`c', 'ueberraschung', '`c', 'printer', '(', ')', '{', '\n', 'if', '(', 'eps', '>=', '0', '`s', '.', '`s', '3', '`s', '4', '`s', '5', '`s', 'e', '`s', '+', '`s', '4', ')', '`l', '{', '//', '`Cs', 'fixme', '\n', '`u', 'print', '(', '"', '.', '.', '.', '`C', 'überraschung', '"', ')', ';', '\n', '}', 'l`', '\n', '}']
 
 00311
 
 00411
 
 00511
+[source, python]
+['void', '`c', 'test', '`u', '`C', 'word', '`c', 'u', 'e', 'b', 'e', 'r', 'r', 'a', 's', 'c', 'h', 'u', 'n', 'g', '`c', 'pr', 'inter', 'w`', '(', ')', '{', '\n', 'if', '(', '`c', 'ep', 's', 'w`', '>=', '`c', '0', '.', '3', '4', '5', 'e', '+', '4', 'w`', ')', '`l', '{', '//', '`c', '`Cs', 'fix', 'me', 'w`', '\n', '`u', 'print', '(', '"', '.', '.', '.', '`c', '`C', 'ü', 'b', 'e', 'r', 'r', 'a', 's', 'c', 'h', 'u', 'n', 'g', 'w`', '"', ')', ';', '\n', '}', 'l`', '\n', '}']
 
 00611

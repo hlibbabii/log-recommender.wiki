@@ -25,12 +25,14 @@ For details on different splitting approaches please see ...
 
 ==== Possible values:
 * `0` - No splitting is done
-* `1` - 
-* `2` -
-* `3` -
-* `4` - 
-* `5` -
-* `6` - 
+* `1` - came-case and underscore splitting are applied
+* `2` - same as `1` plus splitting of numbers into digits
+* `3` - same as `2` plus splitting based on dictionary and frequencies-based heuristic (see ...)
+* `4` - words are split with bpe (byte-pair encoding) with `n_merges=5000` (see ... for more details about bpe)
+* `5` - words are split with bpe (byte-pair encoding) with `n_merges=5000` (see ... for more details about bpe)
+* `6` - words are split with bpe (byte-pair encoding) with `n_merges=5000` (see ... for more details about bpe)
+
+For spl
 
 === SPLIT_REPR
 This parameter defines the approach that is taken to represent split words. Please see ... for information about the approaches.
@@ -41,11 +43,13 @@ This parameter defines the approach that is taken to represent split words. Plea
 
 ==== Connection to SPLIT:
 For SPLIT = `0`: 
-Split parameter will have no effect and for both SPLIT_REPR = 0 and SPLIT_REPR = 1 the same output will be produced.
+Split parameter will have no effect and for both `SPLIT_REPR = 0` and `SPLIT_REPR = 1` the same output will be produced.
 
-For SPLIT = `{1,2}`:
+For SPLIT = `1`:
+Usage of `SPlLIT_REPR = 1` is obsobsp;te 
 
-For SPLIT = `{3,4,5,6}`:
+For SPLIT = `{2,3,4,5,6}`:
+Generally speaking, the more subwords words on average are split into, the more benefitual will be the usage of boundaries approach in terms of number of tokens.  
 
 === TABS_NEWLINES
 This parameter defines whether tabs and newlines should be kept.

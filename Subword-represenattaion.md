@@ -1,6 +1,6 @@
-== Subword representation approaches
+## Subword representation approaches
 
-=== Separators 
+### Separators 
 
 
 
@@ -37,7 +37,7 @@ N_PLAY|ER|S_NUM
 n <us_sep> play <sc_sep> er <sc_sep> s <us_sep> num 
 ```
 
-=== boundaries
+### boundaries
 
 while
 ```

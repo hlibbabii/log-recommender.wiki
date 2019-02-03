@@ -20,7 +20,7 @@
     1. [Transfer learning](https://github.com/hlibbabii/log-recommender/wiki/Transfer-learning)
     1. [Classification parameter hypersearch]()
     1. [Classifier evaluation](https://github.com/hlibbabii/log-recommender/wiki/Classifier-evaluation)
-1. [Discussion]
+1. [Discussion]()
 1. [Future work](https://github.com/hlibbabii/log-recommender/wiki/Future-work)
 1. [Conclusion]()
 1. [Appendix. Preprocessing Configurations Examples](https://github.com/hlibbabii/log-recommender/wiki/Preprocessing-configurations-examples)

@@ -1,5 +1,3 @@
-## Background Information
-
 ### Brief Introduction to Language Modeling
 The term *language model* according to [1] is a probability distribution that captures the statistical regularities of the generation of language.
 

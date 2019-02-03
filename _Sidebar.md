@@ -12,4 +12,4 @@
     1. [Vocabulary modeling evaluation](https://github.com/hlibbabii/log-recommender/wiki/Vocabulary-modeling-evaluation)
 1. [Future work](https://github.com/hlibbabii/log-recommender/wiki/Future-work)
 1. [Conclusion]()
-1. [Appendix](https://github.com/hlibbabii/log-recommender/wiki/Preprocessing-configurations-examples)
+1. [Appendix. Preprocessing Configurations Examples](https://github.com/hlibbabii/log-recommender/wiki/Preprocessing-configurations-examples)

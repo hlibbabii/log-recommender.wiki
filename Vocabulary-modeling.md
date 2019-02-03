@@ -231,16 +231,6 @@ Later we will discuss the difference between representations from the perspectiv
 https://github.com/hlibbabii/log-recommender/wiki/Subword-represenattaion
 
 
-# Future work regarding data preprocessing (ordered by priority)
-- Typo Fixing. Misspelled words also increase the vocabulary size. Currently done based on the heuristic used for same-case splitting as well as Levenstein distance between a word and possible fixes. Related papers: **TBD**
-- Consider words like *Café* and *Naїve* as English by replacing non-asci characters with asci ones [(Issue link)](https://github.com/hlibbabii/log-recommender/issues/16)
-- Consider using a separate Neural network for word splitting as proposed in [Splitting source code identifiers using Bidirectional LSTM Recurrent Neural Network](https://arxiv.org/abs/1805.11651) and check against the benchmark (manually_tagged_splittings.txt). 
-- Technical:
-  - Resolving Unicode decode errors [(Issue link)](https://github.com/hlibbabii/log-recommender/issues/15)
-
-
-  **For technical details see:**  https://github.com/hlibbabii/log-recommender/wiki/Preprocessing-params
-
 # References
 
 [1] Miltiadis Allamanis and Charles Sutton. 2013. Mining source code repositories

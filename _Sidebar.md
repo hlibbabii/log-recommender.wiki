@@ -7,7 +7,7 @@
     1. [Long Short Term Memory Networks (LSTM)](https://github.com/hlibbabii/log-recommender/wiki/Background-Information#long-short-term-memory-networks-lstm)
 1. [State of the art](https://github.com/hlibbabii/log-recommender/wiki/State-of-the-art)
 1. [Vocab modeling](https://github.com/hlibbabii/log-recommender/wiki/Vocabulary-modeling)
-    1. [Data Gathering and preprocessing](https://github.com/hlibbabii/log-recommender/wiki/https://github.com/hlibbabii/log-recommender/wiki/Vocabulary-modeling#data-gathering-and-preprocessing)
+    1. [Data Gathering and preprocessing](https://github.com/hlibbabii/log-recommender/wiki/Vocabulary-modeling#data-gathering-and-preprocessing)
     1. [Preprocessing configurations](https://github.com/hlibbabii/log-recommender/wiki/Preprocessing-configurations)
     1. [Vocabulary modeling evaluation](https://github.com/hlibbabii/log-recommender/wiki/Vocabulary-modeling-evaluation)
 1. [Language modeling](https://github.com/hlibbabii/log-recommender/wiki/Language-modelling)

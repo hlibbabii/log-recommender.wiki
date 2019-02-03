@@ -1,5 +1,3 @@
-## Language model building
-
 #### Neural network architecture}
 
 ##### embedding vector size (es)

@@ -1,6 +1,4 @@
-## Building classifier   
-
-### Generation of a dataset for classification
+## Generation oflabeled data for classification
 
 ### Gathering log statements
 

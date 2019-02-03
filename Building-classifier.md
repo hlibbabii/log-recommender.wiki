@@ -1,4 +1,4 @@
-## Generation oflabeled data for classification
+## Generation of labeled data for classification
 
 ### Gathering log statements
 

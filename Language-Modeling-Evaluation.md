@@ -30,9 +30,9 @@ lm_training = LMTraining(
 )
 ```
 
-## Performance depending on vocab size and amount of data used
+### Performance depending on vocab size and amount of data used
 
-### 50%, 1+1 epoch
+#### 50%, 1+1 epoch
 
 vocab - 1000
 
@@ -58,7 +58,7 @@ vocab - 10000
 1.662154 1.605309 0.696347 0.764477 (876 min)
 ```
 
-### 5%, 10 + 10 epochs
+#### 5%, 10 + 10 epochs
 
 vocab - 1000
 
@@ -81,9 +81,9 @@ vocab - 10000
 ...in progress ...
 ```
 
-## Performance depending on bptt
+### Performance depending on bptt
 
-### 5%, 10 epoch, vocab - 1000
+#### 5%, 10 epoch, vocab - 1000
 
 bptt = 990
 
@@ -97,7 +97,7 @@ bptt = 490
 1.15113 1.50791 0.667299 0.750566 (588 min)
 ```
 
-### 5%, 10 epoch, vocab - 5000
+#### 5%, 10 epoch, vocab - 5000
 
 bptt = 990
 
@@ -123,7 +123,7 @@ bptt = 20
 1.3127 1.939411 0.63452 0.713939 (444 min)
 ```
 
-### 5%, 10 epoch, vocab - 10000
+#### 5%, 10 epoch, vocab - 10000
 
 bptt = 990
 
@@ -137,7 +137,7 @@ bptt = 490
 1.41428 1.889693 0.656356 0.730259
 ```
 
-### 50%, 1 epoch, vocab - 1000
+#### 50%, 1 epoch, vocab - 1000
 
 bptt = 90 (bs = 128/64)
 
@@ -145,14 +145,14 @@ bptt = 90 (bs = 128/64)
 1.245649 1.293648 0.702022 0.779866 (360 min)
 ```
 
-### 50%, 1 epoch, vocab - 10000
+#### 50%, 1 epoch, vocab - 10000
 
 bptt = 20 (bs = 128/64)
 
 ```shell
 1.609603 1.782578 0.668518 0.741076 (498 min)
 ```
-### 50%, 1 epoch, vocab - 5000
+#### 50%, 1 epoch, vocab - 5000
 
 bptt = 10 (bs = )
 
@@ -182,3 +182,10 @@ bptt = 290 (bs = 64/32)
 ```shell
 1.558593 1.57891 0.682452 0.755955 (376 min)
 ```
+
+### LM Performance depending on vocab size
+
+### LM Performance depending on subword representation
+
+### LM performance with and without cahce
+

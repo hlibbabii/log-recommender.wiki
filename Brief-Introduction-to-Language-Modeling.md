@@ -19,22 +19,7 @@ For example, for 3-gram model the probability of the occurrence of the n-th word
 
 $$P(w_n|{w_{n-1},w_{n-2}})=\frac{P(w_n, w_{n-1},w_{n-2})}{P(w_{n-1},w_{n-2})}$$
 
-### Brief Introduction to Neural Networks and Deep Learning
-******************           Weights, activations, loss function, training, training/validation set, overfitting      **********
-
-### Using Recurrent Neural Networks (RNN) for Language Modeling
-******************           Here we explain the architecture of RNN and how it exploits the sequential nature of text data       **********
-
-### Long Short Term Memory Networks (LSTM)
-******************           Explain about long-distance context, forgetting of RNN, briefly explain LSTM and show pictures from [3]     ************
-
 #### References
 [1]  Jay  M. Ponte and W.  Bruce  Croft.   A  language modeling approach to information re-trieval.   InProceedings of the 21st Annual International ACM SIGIR Conference on Re-search and Development in Information Retrieval, SIGIR ’98, pages 275–281, New York, NY, USA, 1998. ACM.
 
 [2]  Fei Song and W. Bruce Croft.   A general language model for information retrieval.   InProceedings of the Eighth International Conference on Information and Knowledge Management, CIKM ’99, pages 316–321, New York, NY, USA, 1999. ACM.
-
-[3] http://colah.github.io/posts/2015-08-Understanding-LSTMs/
-
-[] Graves A. (2012) Long Short-Term Memory. In: Supervised Sequence Labelling with Recurrent Neural Networks. Studies in Computational Intelligence, vol 385. Springer, Berlin, Heidelberg
-
-[] Hochreiter, Sepp, and Jürgen Schmidhuber. "Long short-term memory." Neural computation 9.8 (1997): 1735-1780.

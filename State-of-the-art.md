@@ -1,22 +1,24 @@
 ### Lang modeling for source code
 
-Hellendoorn et al. [2] use Allamanis et al's dataset [1], describe how he preprocesses the data and which results he gets
+> Hellendoorn et al. [2] use Allamanis et al's dataset [1], describe how he preprocesses the data and which results he gets
 
 ### Vocabulary modeling
 
-[3] [35] Existing work about splitting?
+> [3] [35] Existing work about splitting?
 
 ### Transfer learning
 
-[4] UlmFit here?
+> [4] UlmFit here?
 
 ### Supporting logging activities by using deep learning
 
 ### Supporting logging activities by using other techniques
 
-[6] built a classifier which tries to guess whether a certain snippet should be logged
-
-[5] use the ordinal regression model to predict the log level of a log statement
+> [6] built a classifier which tries to guess whether a certain snippet should be logged
+>
+> [5] use the ordinal regression model to predict the log level of a log statement
+>
+> There are some more 
 
 #### References
 [1]  Miltiadis Allamanis and Charles Sutton.   Mining Source Code Repositories at Massive Scale using Language Modeling.   InThe 10th Working Conference on Mining Software Repositories, pages 207–216. IEEE, 2013.

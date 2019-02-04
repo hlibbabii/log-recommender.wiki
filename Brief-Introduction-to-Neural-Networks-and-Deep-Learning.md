@@ -1,0 +1,1 @@
+> Weights, activations, loss function, training, training/validation set, overfitting

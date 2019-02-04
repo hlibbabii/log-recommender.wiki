@@ -1,0 +1,1 @@
+> Explain about long-distance context, forgetting of RNN, briefly explain LSTM and show pictures from [3]

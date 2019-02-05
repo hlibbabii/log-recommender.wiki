@@ -1,3 +1,5 @@
+## Reducing Vocabulary Size
+
 When talking about **vocabulary** in NLP, we mean the number of unique tokens in a corpus. 
 
 In the source code, we can see many words that occur often across the projects. For example, language keywords (`while`, `private`, `int`, etc.), names of common library methods (`compareTo`, `split`, `toString`, etc.), common identifier names (`counter`, `i`, `tmp`, etc.). N most often worms make up k % of all vocabulary size. 

@@ -1,3 +1,5 @@
+## Preprocess Configurations
+
 ### Configuration parameters
 
 > Here we say taht what goes below its a bit more formal represenation of what we talked about in the previous chapter.
@@ -77,4 +79,4 @@ TABS_NEWLINES = 1
 ### Order of preprocessing
 
 > Here we specify the order in which preprocessings go: 
-> basic splitting, to-lower-casing, removing non-eng words, everything else 
+> basic splitting, to-lower-casing, removing non-eng words, everything else

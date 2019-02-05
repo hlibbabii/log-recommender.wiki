@@ -1,3 +1,5 @@
+# Building Classifier 
+
 ## Generation of labeled data for classification
 
 ### Gathering log statements
@@ -45,4 +47,3 @@ WARN_OPTIONS = '[Ww]arn|WARN|[Ww]arning|WARNING|w|logW'
 ERROR_OPTIONS = '[Ee]rror|ERROR|e|logE'
 FATAL_OPTIONS = '[Ff]atal|FATAL|[Ss]evere|SEVERE|s|f'
 ```
-

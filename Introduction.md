@@ -1,3 +1,11 @@
+> Why does my research matter? research question
+
+> Goal?
+
+> Approach
+
+> Structure of the thesis
+
 Logically our research can be divided into three big parts: 
 * studying source code vocabulary modeling approaches; 
 * training of a language model; 

@@ -23,7 +23,7 @@ REGEX TBA
 
 and the threshold **1.0%**, the number of projects that are left is **n** out of **N**, the number of files that contain at least one log statement in those **N** projects is **k** out of **K**.
 
-## Limitation of context length
+### Limitation of context length
 
 Each example in a dataset is N_LIMIT of words before the position which is considered to be the location of a log statement, and N_LIMIT words after. Those contexts around the position where there should be a log statement is labeled with `True`, the one around a place where there should be no log statement is marked as `False`.
 
@@ -45,6 +45,4 @@ WARN_OPTIONS = '[Ww]arn|WARN|[Ww]arning|WARNING|w|logW'
 ERROR_OPTIONS = '[Ee]rror|ERROR|e|logE'
 FATAL_OPTIONS = '[Ff]atal|FATAL|[Ss]evere|SEVERE|s|f'
 ```
-
-### Model training
 

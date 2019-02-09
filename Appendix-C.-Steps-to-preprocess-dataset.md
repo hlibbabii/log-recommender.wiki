@@ -21,3 +21,11 @@ find . -name "*.java" | wc -l
 ```shell
 2130311
 ```
+
+```shell
+ du -sh raw_datasets/allamanis/all
+```
+
+```
+17G	raw_datasets/allamanis/all
+```

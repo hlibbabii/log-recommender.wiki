@@ -36,7 +36,9 @@ cp -r "$PATH_TO_RAW_ALLAMANIS_DATASET/all" "$PATH_TO_RAW_ALLAMANIS_DATASET/nodup
 
 Removing duplicated files
 ```shell
+.
 ```
+
 ```shell
 Total duplicates removed: 454772 out of 459562
 ```
@@ -44,6 +46,7 @@ Checking the number of files in the resulting set
 ```shell
 find "$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all" -name "*.java" | wc -l
 ```
+
 ```shell
 1675434 
 ```
@@ -57,6 +60,7 @@ Checking number of projects in training/test/validation sets
 ```shell
 $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/ | wc -l
 ```
+
 ```shell
 10106
 ```

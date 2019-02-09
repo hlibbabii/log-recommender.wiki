@@ -32,6 +32,8 @@ lm_training = LMTraining(
 )
 ```
 
+## v1.0.0
+
 ### Performance depending on vocab size and amount of data used
 
 #### 50%, 1+1+1+... epoch

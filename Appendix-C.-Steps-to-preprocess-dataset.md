@@ -42,7 +42,9 @@ Removing duplicated files
 ```shell
 Total duplicates removed: 454772 out of 459562
 ```
+
 Checking the number of files in the resulting set
+
 ```shell
 find "$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all" -name "*.java" | wc -l
 ```

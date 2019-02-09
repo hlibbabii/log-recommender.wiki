@@ -27,7 +27,7 @@ find "$PATH_TO_RAW_ALLAMANIS_DATASET/all" -name "*.java" | wc -l
 ```
 
 ```
-17G	raw_datasets/allamanis/all
+17G	$PATH_TO_RAW_ALLAMANIS_DATASET/all
 ```
 Copying dataset
 ```shell
@@ -51,7 +51,7 @@ Number of files removed `454877 (21.35%)`
 
 Split the files into the training/test/valid sets
 ````shell
-./split ~/raw_datasets/allamanis/nodup_all/ 70 15 15
+./split ~/$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/ 70 15 15
 ```
 Checking number of projects in training/test/validation sets
 ```shell
@@ -73,4 +73,26 @@ $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/valid/ | wc -l
 ```
 ```shell
 2165
+```
+
+Checking all 3 sets contain different projects:
+```shell
+$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/ > all_projects.tmp
+$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/test/ >> all_projects.tmp
+$PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/valid/ >> all_projects.tmp
+
+cat all_projects.tmp | sort | uniq | wc -l && rm all_projects.tmp 
+```
+```
+14436 <-- everything is alright
+```
+
+Put projects into chunks for easier management of dataset fractions
+```shell
+cd $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/
+chunkify
+cd $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/test/
+chunkify
+cd $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/valid/
+chunkify
 ```

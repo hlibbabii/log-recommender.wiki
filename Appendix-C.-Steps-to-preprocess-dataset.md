@@ -119,11 +119,24 @@ Find non-english files:
 /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt
 /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-valid.txt
 ```
+Number of files before removing non-English files: 1186856/238371/250194
 
 Copy the dataset and remove non-English files
 ```shell
 cp -r ~/raw_datasets/allamanis/nodup_all ~/raw_datasets/allamanis/nodup_en_only
-cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-train.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
-cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
-cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-valid.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
+cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
 ```
+
+Number of files before removing non-English files: 1175186/235356/248094
+
+Check if the number of removed files matches the number of files listed in noneng-projects.txt
+```shell
+(fastai) [hlibbabii@l33 log-recommender-master]$ cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt | grep "^test/"| wc -l
+3015
+(fastai) [hlibbabii@l33 log-recommender-master]$ cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt | grep "^valid/"| wc -l
+2100
+(fastai) [hlibbabii@l33 log-recommender-master]$ cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt | grep "^train/"| wc -l
+11670
+```
+OK!
+

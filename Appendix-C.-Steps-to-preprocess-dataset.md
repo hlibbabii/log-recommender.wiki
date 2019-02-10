@@ -107,6 +107,7 @@ Remove files that are symlinks:
 ```shell
 rm $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/247_code_1/NXT/src/uk/ac/ed/inf/sdp2012/group7/control/ConstantsReuse.java
 rm $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/206_lightscript/.attic2/code/examples/readeval/Yolan.java
+rm $PATH_TO_RAW_ALLAMANIS_DATASET/nodup_all/train/830_OpenAttestation/Source/HisPrivacyCAWebServices2/src/gov/niarl/his/privacyca/TpmSymmetricKeyParams.java
 ```
 
 Parse projects

@@ -112,3 +112,18 @@ Parse projects
 ```shell
 python logrec/dataprep/parse_projects nodup_all
 ```
+
+Find non-english files:
+```shell
+/home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-train.txt
+/home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt
+/home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-valid.txt
+```
+
+Copy the dataset and remove non-English files
+```shell
+cp -r ~/raw_datasets/allamanis/nodup_all ~/raw_datasets/allamanis/nodup_en_only
+cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-train.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
+cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-test.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
+cat /home/lv71161/hlibbabii/prep_datasets/v2/noneng-projects-valid.txt | xargs -I{} rm "/home/lv71161/hlibbabii/raw_datasets/allamanis/nodup_en_only/{}"
+```

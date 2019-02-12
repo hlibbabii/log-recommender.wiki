@@ -234,6 +234,8 @@ bptt = 290 (bs = 64/32)
 
 ### LM Performance depending on subword representation
 
-### LM performance with and without cahce
+### LM performance with and without cache
 
 ##v2.0.0
+
+ 14     1.162458   1.554695   0.706846   0.776869
